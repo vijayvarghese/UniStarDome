@@ -19,8 +19,7 @@ public class StarTrackerImageExporter : MonoBehaviour
     void Start()
     {
         cam = GetComponent<Camera>();
-        allStars = FindObjectsOfType<StarMetadata>();
-        Debug.Log($"Star exporter ready. Catalog size in scene: {allStars.Length}");
+        allStars = FindObjectsByType<StarMetadata>(FindObjectsSortMode.InstanceID);
     }
 
     void Update()
@@ -36,6 +35,14 @@ public class StarTrackerImageExporter : MonoBehaviour
     void CaptureFrame()
     {
         // --- Render to texture ---
+
+        if (allStars.Length == 0){
+            allStars = FindObjectsByType<StarMetadata>(FindObjectsSortMode.InstanceID);
+            Debug.Log($"Star exporter ready. Catalog size in scene: {allStars.Length}");
+        }
+        
+
+
         RenderTexture rt = new RenderTexture(width, height, 24, RenderTextureFormat.ARGB32);
         Texture2D img = new Texture2D(width, height, TextureFormat.RGB24, false);
 
