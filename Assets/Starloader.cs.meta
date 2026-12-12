@@ -1,0 +1,13 @@
+fileFormatVersion: 2
+guid: 93944f4306678e345862d85d491da237
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - starCSV: {fileID: 4900000, guid: a045de26ee09e26fcae235dc1b9731ef, type: 3}
+  - starPrefab: {fileID: 3061309911071508911, guid: c959bf466e1530a02943c9c086e2ef55, type: 3}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
